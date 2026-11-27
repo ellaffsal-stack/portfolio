@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="color-scheme" content="dark">
-    <meta name="theme-color" content="#03040b">
+    <meta name="theme-color" content="#070b14">
 
     <link rel="stylesheet" href="style.css">
 
@@ -20,101 +20,153 @@
 <body>
 
     <header>
-        <h1>Elaf Saleh Al-harthi</h1>
-
         <nav>
-            <a href="#about">About Me</a> |
-            <a href="#projects">Games & Projects</a> |
-            <a href="#references">References</a> |
+            <a href="#about">About Me</a>
+            <a href="#projects">Games & Projects</a>
+            <a href="#references">References</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
+    <section class="hero-banner">
+        <video autoplay loop muted playsinline class="hero-video">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-scrim"></div>
+        <div class="hero-inner">
+            <span class="hero-tag">GAME DEVELOPER & WEB DESIGNER</span>
+            <h1>Elaf Saleh Al-harthi</h1>
+            <p>Indie game developer and web designer crafting engaging 2D/3D games and modern, responsive websites.</p>
+        </div>
+    </section>
+
     <main>
 
-        <section id="about">
-            <h2>About Me</h2>
-
-            <p>
-                An indie game developer and a Computer Science graduate
-                specializing in software development and game development.
-                I have experience in building intelligent systems and
-                interactive applications using GPS/LPS technologies and
-                biometric authentication, in addition to developing
-                websites and 2D/3D games. I have also published a game
-                on Itch.io.
-            </p>
-        </section>
-
-        <section id="projects">
-            <h2>Games & Projects</h2>
-
-            <p>
-                Here is my first game <strong>platformWeb</strong> released
-                on Itch.io. Scan the QR code or click the button below to play!
-            </p>
-
-            <div class="qr-container">
-                <img
-                    src="MyGame.jpg"
-                    alt="Game QR Code"
-                    class="qr-image"
-                >
+        <section id="about" class="glass-card">
+            <div class="section-head">
+                <span class="section-num">01</span>
+                <h2>About Me</h2>
             </div>
 
-            <div class="game-btn-container">
-                <a
-                    href="https://elaf-saleh.itch.io/platformweb"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="game-link-btn"
-                >
-                    Play HexaHazard (Laptop Only)
-                </a>
+            <p class="lead-text">
+                I am a game developer and web designer with a Computer Science
+                background, focused on creating 2D and 3D indie games as well as
+                clean, responsive websites. I have published a game on Itch.io
+                and enjoy bringing creative ideas to life through gameplay and
+                visual web design.
+            </p>
+
+            <div class="highlights-grid">
+                <div class="highlight-box">
+                    <i class="fas fa-gamepad"></i>
+                    <h3>Game Development</h3>
+                    <p>Designing and building 2D and 3D indie games and Itch.io releases.</p>
+                </div>
+                <div class="highlight-box">
+                    <i class="fas fa-pen-nib"></i>
+                    <h3>Web Design</h3>
+                    <p>Crafting modern, responsive layouts, smooth interactions, and portfolios.</p>
+                </div>
+                <div class="highlight-box">
+                    <i class="fas fa-sparkles"></i>
+                    <h3>Interactive Polish</h3>
+                    <p>Focusing on visual feel, clear navigation, and engaging user experience.</p>
+                </div>
             </div>
         </section>
 
-        <section id="references">
-            <h2>References & Recommendations</h2>
+        <section id="projects" class="glass-card">
+            <div class="section-head">
+                <span class="section-num">02</span>
+                <h2>Games & Projects</h2>
+            </div>
 
-            <p>
+            <div class="games-showcase">
+                <div class="featured-game">
+                    <div class="game-info">
+                        <span class="badge">ITCH.IO RELEASE</span>
+                        <h3>HeaxaHazard</h3>
+                        <p>
+                            My published game on Itch.io. Scan the QR code on
+                            your phone or click the button below to play.
+                        </p>
+                        <div class="game-actions">
+                            <a
+                                href="https://elaf-saleh.itch.io/platformweb"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="primary-btn"
+                            >
+                                <i class="fas fa-play"></i>
+                                Play HeaxaHazard
+                            </a>
+                        </div>
+                        <p class="platform-note">
+                            <i class="fas fa-laptop"></i>
+                            <span>Note: Laptop Only</span>
+                        </p>
+                    </div>
+
+                    <div class="qr-card" onclick="toggleQrModal()">
+                        <img
+                            src="MyGame.jpg"
+                            alt="Game QR Code"
+                            class="qr-image"
+                        >
+                        <span class="qr-caption">Tap to zoom QR</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="references" class="glass-card">
+            <div class="section-head">
+                <span class="section-num">03</span>
+                <h2>References & Recommendations</h2>
+            </div>
+
+            <p class="lead-text">
                 Official academic recommendation from Dr. Sultan Aljahdali,
                 Professor of Computer Science and the Former Dean & Founder
                 of the College of Computers and Information Technology
                 at Taif University.
             </p>
 
-            <p>
-                • Recognizes outstanding academic performance, commitment,
-                and professional dedication.
-            </p>
+            <div class="ref-points">
+                <div class="ref-item">
+                    <i class="fas fa-award"></i>
+                    <span>Recognizes outstanding academic performance, commitment, and professional dedication.</span>
+                </div>
+                <div class="ref-item">
+                    <i class="fas fa-lightbulb"></i>
+                    <span>Highlights strong problem-solving skills and persistence through technical challenges.</span>
+                </div>
+                <div class="ref-item">
+                    <i class="fas fa-envelope-open-text"></i>
+                    <span>Official contact and verification details are available within the attached letter (aljahdali@tu.edu.sa).</span>
+                </div>
+            </div>
 
-            <p>
-                • Highlights a strong ability to master complex computer
-                science concepts and persist through technical challenges.
-            </p>
-
-            <p>
-                • Official contact and verification details are available
-                within the attached letter (aljahdali@tu.edu.sa).
-            </p>
-
-            <div class="game-btn-container">
+            <div class="center-action">
                 <a
                     href="‏‏Ms. Elaf Saleh Al-Harthi.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="game-link-btn"
+                    class="primary-btn"
                 >
+                    <i class="fas fa-file-pdf"></i>
                     View Official Recommendation Letter
                 </a>
             </div>
         </section>
 
-        <section id="contact">
-            <h2>Contact</h2>
+        <section id="contact" class="glass-card">
+            <div class="section-head">
+                <span class="section-num">04</span>
+                <h2>Contact</h2>
+            </div>
 
-            <p>Connect with me on my official profiles:</p>
+            <p class="lead-text">Connect with me on my official profiles:</p>
 
             <div class="social-links">
 
@@ -125,7 +177,7 @@
                     class="social-item"
                 >
                     <i class="fab fa-itch-io"></i>
-                    Itch.io
+                    <span>Itch.io</span>
                 </a>
 
                 <a
@@ -133,7 +185,7 @@
                     class="social-item"
                 >
                     <i class="fas fa-envelope"></i>
-                    ellaff.sal@gmail.com
+                    <span>ellaff.sal@gmail.com</span>
                 </a>
 
                 <a
@@ -141,7 +193,7 @@
                     class="social-item"
                 >
                     <i class="fas fa-phone"></i>
-                    0509335061
+                    <span>0509335061</span>
                 </a>
 
                 <a
@@ -151,13 +203,33 @@
                     class="social-item"
                 >
                     <i class="fab fa-linkedin"></i>
-                    LinkedIn
+                    <span>LinkedIn</span>
                 </a>
 
             </div>
         </section>
 
     </main>
+
+    <footer>
+        <p>Elaf Saleh Al-harthi</p>
+    </footer>
+
+    <div id="qrModal" class="qr-modal" onclick="toggleQrModal()">
+        <div class="qr-modal-box" onclick="event.stopPropagation()">
+            <img src="MyGame.jpg" alt="Game QR Code Zoomed">
+            <button type="button" class="close-modal-btn" onclick="toggleQrModal()">
+                Close
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function toggleQrModal() {
+            const modal = document.getElementById('qrModal');
+            modal.classList.toggle('active');
+        }
+    </script>
 
 </body>
 </html>
